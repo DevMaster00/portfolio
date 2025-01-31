@@ -2,23 +2,17 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
 export default defineConfig({
-  base: '/portfolio',  // Set the base path for GitHub Pages
-  plugins: [react({
-    // Add React refresh for development
-    include: '**/*.{jsx,tsx}',
-  })],
+  base: '/portfolio', // For GitHub Pages
+  plugins: [
+    react({
+      include: '**/*.{jsx,tsx}', // React Fast Refresh during dev
+    }),
+  ],
   server: {
-    // Ensure proper host configuration
-    host: true,
-    port: 5173
+    host: true, // For accessibility
+    port: 5173, // Custom port (optional)
   },
-  // Properly configure React build
   build: {
-    sourcemap: true,
-    rollupOptions: {
-      input: {
-        main: './index.html'
-      }
-    }
-  }
+    sourcemap: true, // Enable sourcemaps for production
+  },
 });
