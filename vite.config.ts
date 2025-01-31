@@ -2,17 +2,23 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
 export default defineConfig({
-  base: '/portfolio', // For GitHub Pages
+  base: '/portfolio', // For GitHub Pages or adjust to the appropriate base path if deploying elsewhere
   plugins: [
     react({
-      include: '**/*.{jsx,tsx}', // React Fast Refresh during dev
+      include: '**/*.{jsx,tsx}', // React Fast Refresh during development for .jsx and .tsx files
     }),
   ],
   server: {
-    host: true, // For accessibility
-    port: 5173, // Custom port (optional)
+    host: true,  // Makes the development server accessible over the local network
+    port: 5173,  // Custom port for development server (optional)
   },
   build: {
-    sourcemap: true, // Enable sourcemaps for production
+    sourcemap: true, // Enable sourcemaps for production builds
+    outDir: 'dist', // Customize output directory if necessary
+  },
+  resolve: {
+    alias: {
+      '@': '/src', // Alias for easier import management (optional)
+    },
   },
 });
