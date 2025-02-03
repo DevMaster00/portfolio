@@ -2,7 +2,7 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
 export default defineConfig({
-  base: '/portfolio/', // Adjust to your GitHub Pages path or custom domain path
+  base: '/', // Adjust to your GitHub Pages path or custom domain path
   plugins: [
     react({
       include: '**/*.{jsx,tsx}', // React Fast Refresh during development for .jsx and .tsx files
