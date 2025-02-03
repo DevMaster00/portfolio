@@ -49,7 +49,7 @@ const App: React.FC = () => {
 <header className={`bg-gradient-to-r ${isDarkMode ? 'from-gray-900 to-indigo-700' : 'from-gray-200 to-indigo-300'} text-white`}>
   <div className="container mx-auto px-6 py-24">
     <div className="max-w-3xl">
-      <h1 className="text-5xl font-bold mb-6 text-gray-900 dark:text-gray-200">Hi, I'm Xenon</h1> {/* Lighter in light mode */}
+      <h1 className="text-5xl font-bold mb-6 text-gray-900 dark:text-gray-200">Hi, I'm Surya</h1> {/* Lighter in light mode */}
       <p className="text-xl mb-8 text-gray-800 dark:text-gray-300">
         Full Stack Developer & Team Leader passionate about building exceptional web experiences
       </p>
