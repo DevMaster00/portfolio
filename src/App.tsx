@@ -130,7 +130,7 @@ const App: React.FC = () => {
           id: 2,
           title: "E-commerce Platform",
           description: "Developed a full-featured e-commerce website with shopping cart, product search, and order management functionalities. Integrated payment gateways and user authentication.",
-          image: "./assets/ecomm.jpg",
+          image: "/assets/ecomm.jpg",
           codeLink: "#",
           demoLink: "#"
         },
@@ -138,7 +138,7 @@ const App: React.FC = () => {
           id: 3,
           title: "Task Management App",
           description: "Built a task management app with features like task creation, deadlines, priority tags, and progress tracking. Includes user authentication and task categorization.",
-          image: "./assets/tech.jpg",
+          image: "/assets/tech.jpg",
           codeLink: "#",
           demoLink: "#"
         }
