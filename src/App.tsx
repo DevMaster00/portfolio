@@ -108,40 +108,68 @@ const App: React.FC = () => {
   </div>
 </section>
 
-      {/* Projects Section */}
-      <section className="bg-white dark:bg-gray-800 py-20">
-        <div className="container mx-auto px-6">
-          <div className="flex items-center gap-2 text-blue-600 mb-12">
-            <Code2 size={24} />
-            <h2 className="text-2xl font-bold">Featured Projects</h2>
-          </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {[1, 2, 3].map((project) => (
-              <div key={project} className="bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-700 rounded-lg overflow-hidden hover:shadow-lg transition-shadow">
-                <img
-                  src={`https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=500`}
-                  alt={`Project ${project}`}
-                  className="w-full h-48 object-cover"
-                />
-                <div className="p-6">
-                  <h3 className="text-xl font-semibold mb-2 text-black dark:text-white">Personal Portfolio Website {project}</h3>
-                  <p className="text-gray-600 dark:text-gray-300 mb-4">Built this personalized, responsive portfolio website that showcases my skills, projects, and achievements. Implemented a contact form, a blog section for insights, and a dark mode/light mode toggle.</p>
-                  <div className="flex gap-2">
-                    <a href="#" className="flex items-center gap-1 text-sm text-blue-600 hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-500">
-                      <Github size={16} />
-                      Code
-                    </a>
-                    <a href="#" className="flex items-center gap-1 text-sm text-blue-600 hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-500">
-                      <ExternalLink size={16} />
-                      Live Demo
-                    </a>
-                  </div>
-                </div>
-              </div>
-            ))}
+{/* Projects Section */}
+<section className="bg-white dark:bg-gray-800 py-20">
+  <div className="container mx-auto px-6">
+    <div className="flex items-center gap-2 text-blue-600 mb-12">
+      <Code2 size={24} />
+      <h2 className="text-2xl font-bold">Featured Projects</h2>
+    </div>
+    <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      {/* Map through the array of projects */}
+      {[
+        {
+          id: 1,
+          title: "Personal Portfolio Website",
+          description: "Created a personalized, responsive portfolio to showcase my skills, projects, and achievements. Features include a contact form, blog section, and dark/light mode toggle.",
+          image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=500",
+          codeLink: "#",
+          demoLink: "#"
+        },
+        {
+          id: 2,
+          title: "E-commerce Platform",
+          description: "Developed a full-featured e-commerce website with shopping cart, product search, and order management functionalities. Integrated payment gateways and user authentication.",
+          image: "./assets/ecomm.jpg",
+          codeLink: "#",
+          demoLink: "#"
+        },
+        {
+          id: 3,
+          title: "Task Management App",
+          description: "Built a task management app with features like task creation, deadlines, priority tags, and progress tracking. Includes user authentication and task categorization.",
+          image: "./assets/tech.jpg",
+          codeLink: "#",
+          demoLink: "#"
+        }
+      ].map((project) => (
+        <div key={project.id} className="bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-700 rounded-lg overflow-hidden hover:shadow-xl transition-shadow duration-300 ease-in-out">
+          <img
+            src={project.image}
+            alt={project.title}
+            className="w-full h-48 object-cover"
+          />
+          <div className="p-6">
+            <h3 className="text-xl font-semibold mb-2 text-black dark:text-white">{project.title}</h3>
+            <p className="text-gray-600 dark:text-gray-300 mb-4">{project.description}</p>
+            <div className="flex gap-2">
+              <a href={project.codeLink} className="flex items-center gap-1 text-sm text-blue-600 hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-500" aria-label="View project code">
+                <Github size={16} />
+                Code
+              </a>
+              <a href={project.demoLink} className="flex items-center gap-1 text-sm text-blue-600 hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-500" aria-label="View live demo">
+                <ExternalLink size={16} />
+                Live Demo
+              </a>
+            </div>
           </div>
         </div>
-      </section>
+      ))}
+    </div>
+  </div>
+</section>
+
+
 
 {/* Experience Section */}
 <section className="py-20">
