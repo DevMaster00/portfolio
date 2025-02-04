@@ -123,15 +123,15 @@ const App: React.FC = () => {
           title: "Personal Portfolio Website",
           description: "Created a personalized, responsive portfolio to showcase my skills, projects, and achievements. Features include a contact form, blog section, and dark/light mode toggle.",
           image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=500",
-          codeLink: "#",
-          demoLink: "#"
+          codeLink: "https://github.com/DevMaster00",
+          demoLink: "https://devsurya.netlify.app/"
         },
         {
           id: 2,
           title: "E-commerce Platform",
           description: "Developed a full-featured e-commerce website with shopping cart, product search, and order management functionalities. Integrated payment gateways and user authentication.",
           image: "/assets/ecomm.jpg",
-          codeLink: "#",
+          codeLink: "https://github.com/DevMaster00",
           demoLink: "#"
         },
         {
@@ -139,8 +139,8 @@ const App: React.FC = () => {
           title: "Task Management App",
           description: "Built a task management app with features like task creation, deadlines, priority tags, and progress tracking. Includes user authentication and task categorization.",
           image: "/assets/tech.jpg",
-          codeLink: "#",
-          demoLink: "#"
+          codeLink: "https://github.com/DevMaster00",
+          demoLink: "https://devtasker.netlify.app/"
         }
       ].map((project) => (
         <div key={project.id} className="bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-700 rounded-lg overflow-hidden hover:shadow-xl transition-shadow duration-300 ease-in-out">
