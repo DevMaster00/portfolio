@@ -55,15 +55,15 @@ const App: React.FC = () => {
       </p>
       <div className="flex space-x-4">
         <a
-          href="https://github.com"
-          className="flex items-center gap-2 bg-white text-blue-600 px-6 py-2 rounded-lg hover:bg-orange-500 transition-colors dark:bg-gray-800 dark:text-white dark:hover:bg-gray-600"
+          href="https://github.com/DevMaster00"
+          className="flex items-center gap-2 bg-white text-blue-600 px-6 py-2 rounded-lg hover:bg-gray-400 transition-colors dark:bg-gray-800 dark:text-white dark:hover:bg-gray-600"
         >
           <Github size={20} />
           GitHub
         </a>
         <a
-          href="https://linkedin.com"
-          className="flex items-center gap-2 bg-transparent border-2 border-white text-white px-6 py-2 rounded-lg hover:bg-orange-600 transition-colors dark:border-gray-700 dark:text-gray-300 dark:hover:bg-gray-600"
+          href="https://www.linkedin.com/in/surya9/"
+          className="flex items-center gap-2 bg-transparent border-2 border-white text-white px-6 py-2 rounded-lg hover:bg-blue-600 transition-colors dark:border-gray-700 dark:text-gray-300 dark:hover:bg-gray-600"
         >
           <Linkedin size={20} />
           LinkedIn
@@ -90,17 +90,17 @@ const App: React.FC = () => {
           <h2 className="text-2xl font-bold text-black dark:text-white">About Me</h2>
         </div>
         <p className="text-gray-600 dark:text-gray-300 mb-6">
-          With over 5 years of experience in web development, I specialize in building scalable applications
+          With over 7+ years of multinational experience in web development, I specialize in building scalable applications
           using modern technologies. I'm passionate about clean code, user experience, and solving complex problems.
         </p>
         <div className="grid grid-cols-2 gap-4">
           <div className="bg-white dark:bg-gray-800 p-4 rounded-lg shadow-sm">
             <h3 className="font-semibold mb-2 text-black dark:text-white">Frontend</h3>
-            <p className="text-gray-600 dark:text-gray-300">React, TypeScript, Tailwind CSS</p>
+            <p className="text-gray-600 dark:text-gray-300">React, NextJS, TypeScript, Tailwind CSS</p>
           </div>
           <div className="bg-white dark:bg-gray-800 p-4 rounded-lg shadow-sm">
             <h3 className="font-semibold mb-2 text-black dark:text-white">Backend</h3>
-            <p className="text-gray-600 dark:text-gray-300">Node.js, Python, PostgreSQL</p>
+            <p className="text-gray-600 dark:text-gray-300">Node.js, Springboot, Python, MongoDB, PostgreSQL</p>
           </div>
         </div>
       </div>
@@ -113,14 +113,14 @@ const App: React.FC = () => {
   <div className="container mx-auto px-6">
     <div className="flex items-center gap-2 text-blue-600 mb-12">
       <Code2 size={24} />
-      <h2 className="text-2xl font-bold">Featured Projects</h2>
+      <h2 className="text-2xl font-bold text-black dark:text-white">Featured Projects</h2>
     </div>
     <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
       {/* Map through the array of projects */}
       {[
         {
           id: 1,
-          title: "Personal Portfolio Website",
+          title: "Personal Portfolio",
           description: "Created a personalized, responsive portfolio to showcase my skills, projects, and achievements. Features include a contact form, blog section, and dark/light mode toggle.",
           image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=500",
           codeLink: "https://github.com/DevMaster00",
@@ -128,15 +128,15 @@ const App: React.FC = () => {
         },
         {
           id: 2,
-          title: "E-commerce Platform",
+          title: "Eco Shoppe",
           description: "Developed a full-featured e-commerce website with shopping cart, product search, and order management functionalities. Integrated payment gateways and user authentication.",
           image: "/assets/ecomm.jpg",
           codeLink: "https://github.com/DevMaster00",
-          demoLink: "#"
+          demoLink: "https://ecoshoppe.netlify.app/"
         },
         {
           id: 3,
-          title: "Task Management App",
+          title: "Tasker",
           description: "Built a task management app with features like task creation, deadlines, priority tags, and progress tracking. Includes user authentication and task categorization.",
           image: "/assets/tech.jpg",
           codeLink: "https://github.com/DevMaster00",
@@ -190,7 +190,7 @@ const App: React.FC = () => {
           role: "BackEnd Developer",
           company: "FinTech Corp",
           period: "2020 - 2022",
-          description: "Developed Middleware implementations, involved in Database Architecture and deployed production ready applications using Java."
+          description: "Developed Middleware implementations using Java & MVC architecture. Involved in Database implementations using JSON & NoSQL and deployed production ready applications via CI/CD pipe-line."
         },
         {
           role: "FrontEnd Developer",
@@ -257,17 +257,17 @@ const App: React.FC = () => {
           </p>
           <div className="flex justify-center space-x-6">
             {/* Connect Button */}
-            <a href="mailto:john@example.com" className="flex items-center gap-2 bg-white/10 px-6 py-3 rounded-lg hover:bg-orange-700 transition-colors">
+            <a href="mailto:ayrus9@proton.me" className="flex items-center gap-2 bg-white/10 px-6 py-3 rounded-lg hover:bg-blue-700 transition-colors">
               <Mail size={20} />
               Connect
             </a>
             {/* Download Resume Button */}
             <button
               onClick={() => setIsModalOpen(true)} // Show the modal when the button is clicked
-              className="flex items-center gap-2 bg-white/10 px-6 py-3 rounded-lg hover:bg-orange-700 transition-colors"
+              className="flex items-center gap-2 bg-white/10 px-6 py-3 rounded-lg hover:bg-blue-700 transition-colors"
             >
               <File size={20} />
-              Download Resume
+              Need Resume?
             </button>
           </div>
         </div>
