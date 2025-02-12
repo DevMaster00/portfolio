@@ -13,7 +13,7 @@ const App: React.FC = () => {
   const handleSubmit = (e: FormEvent): void => {
     e.preventDefault();
     // Replace 'yourSecretPasscode' with the desired passcode
-    if (passcode === 'yourSecretPasscode') {
+    if (passcode === 'HireSurya2025') {
       setIsModalOpen(false); // Close modal after correct passcode
       // Trigger the download after the correct passcode
       const link = document.createElement('a');
@@ -51,7 +51,7 @@ const App: React.FC = () => {
     <div className="max-w-3xl">
       <h1 className="text-5xl font-bold mb-6 text-gray-900 dark:text-gray-200">Hi, I'm Surya</h1> {/* Lighter in light mode */}
       <p className="text-xl mb-8 text-gray-800 dark:text-gray-300">
-        Full Stack Developer & Team Leader passionate about building exceptional web experiences
+        Full Stack Developer & Team Leader, passionate about building exceptional web experiences for your business.
       </p>
       <div className="flex space-x-4">
         <a
@@ -190,7 +190,7 @@ const App: React.FC = () => {
           role: "BackEnd Developer",
           company: "FinTech Corp",
           period: "2020 - 2022",
-          description: "Developed Middleware implementations using Java & MVC architecture. Involved in Database implementations using JSON & NoSQL and deployed production ready applications via CI/CD pipe-line."
+          description: "Implemented middleware solutions using Java and MVC architecture. Contributed to database design and integration with JSON and NoSQL, and deployed production-ready applications through a CI/CD pipeline."
         },
         {
           role: "FrontEnd Developer",
@@ -267,7 +267,7 @@ const App: React.FC = () => {
               className="flex items-center gap-2 bg-white/10 px-6 py-3 rounded-lg hover:bg-blue-700 transition-colors"
             >
               <File size={20} />
-              Need Resume?
+              Download Resume
             </button>
           </div>
         </div>
