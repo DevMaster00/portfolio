@@ -90,7 +90,7 @@ const App: React.FC = () => {
           <h2 className="text-2xl font-bold text-black dark:text-white">About Me</h2>
         </div>
         <p className="text-gray-600 dark:text-gray-300 mb-6">
-          With over 7+ years of multinational experience in web development, I specialize in building scalable applications
+          With over 6+ years of multinational experience in custom web & app development, I specialize in building scalable applications
           using modern technologies. I'm passionate about clean code, user experience, and solving complex problems.
         </p>
         <div className="grid grid-cols-2 gap-4">
@@ -225,18 +225,18 @@ const App: React.FC = () => {
                 className="w-full px-4 py-2 mb-4 border border-gray-300 rounded-lg"
               />
               <div className="flex justify-between items-center">
-                <button
-                  type="submit"
-                  className="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-orange-700 transition-colors"
-                >
-                  Submit
-                </button>
-                <button
+              <button
                   type="button"
                   onClick={() => setIsModalOpen(false)}
                   className="bg-red-600 text-white px-4 py-2 rounded-lg hover:bg-red-700 transition-colors"
                 >
                   Close
+                </button>
+                <button
+                  type="submit"
+                  className="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition-colors"
+                >
+                  Submit
                 </button>
               </div>
             </form>
