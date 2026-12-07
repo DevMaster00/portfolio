@@ -181,21 +181,6 @@ const App: React.FC = () => {
             ))}
           </div>
           <div className="flex items-center gap-2 pl-2 shrink-0">
-            <a
-              href="/SS_Resume.pdf"
-              download
-              className="hidden sm:flex items-center gap-1.5 font-mono text-xs px-3 py-1.5 rounded border border-[#E4E1D6] dark:border-[#232938] hover:border-amber-400 dark:hover:border-amber-400 transition-colors"
-            >
-              <File size={14} />
-              resume
-            </a>
-            <a
-              href="mailto:ayrus9@proton.me"
-              className="hidden sm:flex items-center gap-1.5 font-mono text-xs px-3 py-1.5 rounded border border-[#E4E1D6] dark:border-[#232938] hover:border-amber-400 dark:hover:border-amber-400 transition-colors"
-            >
-              <Mail size={14} />
-              contact
-            </a>
             <button
               onClick={toggleDarkMode}
               aria-label="Toggle dark mode"
@@ -419,7 +404,7 @@ const App: React.FC = () => {
               Connect
             </a>
             <a
-              href="/resume.pdf"
+              href="/SS_Resume.pdf"
               download
               className="flex items-center gap-2 font-mono text-sm px-5 py-2.5 rounded border border-[#1B1F27] dark:border-[#E7E9EE] hover:border-amber-400 dark:hover:border-amber-400 transition-colors"
             >
