@@ -79,7 +79,7 @@ const PROJECTS = [
 const EXPERIENCE = [
     {
     role: 'Software Engineer & Team Lead',
-    company: 'Confidential — Grocery Delivery & E-commerce Startup',
+    company: 'Confidential — E-commerce & Delivery Platform',
     period: '2024 — Present',
     bullets: [
       'Leading a team of developers to build and maintain scalable e-commerce and delivery applications, ensuring high performance and reliability.',
